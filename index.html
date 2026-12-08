@@ -11,15 +11,16 @@
   body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
   main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
   header { display:flex; gap:16px; align-items:center; }
-  header img { width:64px; height:64px; border-radius:14px; }
+  header img { width:64px; height:64px; border-radius:14px; flex:none; }
   h1 { font-size:1.7rem; margin:0; }
   h2 { font-size:1.15rem; margin:2.2em 0 .6em; color:var(--gold); }
   a { color:var(--teal); }
   .lead { color:var(--dim); margin:.2em 0 0; }
   .add { display:flex; flex-wrap:wrap; gap:24px; align-items:center; background:var(--card); border-radius:14px; padding:20px; margin-top:28px; }
+  .add div { flex:1 1 240px; }
   .add img { width:180px; height:180px; border-radius:8px; background:#fff; }
   .btn { display:inline-block; background:var(--gold); color:#101418; font-weight:600; text-decoration:none; padding:10px 16px; border-radius:10px; }
-  code { font:13px/1.5 ui-monospace, "JetBrains Mono", monospace; word-break:break-all; background:#0b0e11; padding:2px 5px; border-radius:5px; }
+  code { font:13px/1.5 ui-monospace, "JetBrains Mono", monospace; overflow-wrap:anywhere; word-break:break-all; background:#0b0e11; padding:2px 5px; border-radius:5px; }
   .app { background:var(--card); border-radius:14px; padding:16px 20px; margin:12px 0; }
   .app h3 { margin:0 0 .2em; font-size:1.05rem; }
   .app p { margin:.4em 0; }
@@ -40,11 +41,11 @@
 </header>
 
 <div class="add">
-  <img src="repo-qr.png" alt="QR code for the repository address">
   <div>
     <p><a class="btn" href="fdroidrepos://veigapunk.github.io/fdroid/repo?fingerprint=6BF33C95EE5656CF6840C68AEC65E0B4C923D622B5D2B6F83B9454FA4375BE2D">Add to F-Droid</a></p>
     <p>On your phone, tap the button. On a computer, scan the code with the F-Droid app.</p>
   </div>
+  <img src="repo-qr.png" alt="QR code for the repository address">
 </div>
 
 <h2>Add it by hand</h2>
