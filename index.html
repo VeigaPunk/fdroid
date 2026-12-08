@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VeigaPunk F-Droid repository</title>
+<link rel="icon" href="icon.png">
+<style>
+  :root { color-scheme: dark; --bg:#101418; --fg:#e8e6e1; --dim:#9aa3a8; --gold:#f2b84b; --teal:#5fc9b8; --card:#182027; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 64px; }
+  header { display:flex; gap:16px; align-items:center; }
+  header img { width:64px; height:64px; border-radius:14px; }
+  h1 { font-size:1.7rem; margin:0; }
+  h2 { font-size:1.15rem; margin:2.2em 0 .6em; color:var(--gold); }
+  a { color:var(--teal); }
+  .lead { color:var(--dim); margin:.2em 0 0; }
+  .add { display:flex; flex-wrap:wrap; gap:24px; align-items:center; background:var(--card); border-radius:14px; padding:20px; margin-top:28px; }
+  .add img { width:180px; height:180px; border-radius:8px; background:#fff; }
+  .btn { display:inline-block; background:var(--gold); color:#101418; font-weight:600; text-decoration:none; padding:10px 16px; border-radius:10px; }
+  code { font:13px/1.5 ui-monospace, "JetBrains Mono", monospace; word-break:break-all; background:#0b0e11; padding:2px 5px; border-radius:5px; }
+  .app { background:var(--card); border-radius:14px; padding:16px 20px; margin:12px 0; }
+  .app h3 { margin:0 0 .2em; font-size:1.05rem; }
+  .app p { margin:.4em 0; }
+  .af { color:var(--dim); font-size:.93rem; }
+  .af b { color:var(--fg); font-weight:600; }
+  ol li { margin:.3em 0; }
+  footer { color:var(--dim); font-size:.9rem; margin-top:40px; }
+</style>
+</head>
+<body>
+<main>
+<header>
+  <img src="icon.png" alt="">
+  <div>
+    <h1>VeigaPunk F-Droid repository</h1>
+    <p class="lead">Search, Minerva and Bluff Harbour, with updates through F-Droid, Droid-ify or Neo Store.</p>
+  </div>
+</header>
+
+<div class="add">
+  <img src="repo-qr.png" alt="QR code for the repository address">
+  <div>
+    <p><a class="btn" href="fdroidrepos://veigapunk.github.io/fdroid/repo?fingerprint=6BF33C95EE5656CF6840C68AEC65E0B4C923D622B5D2B6F83B9454FA4375BE2D">Add to F-Droid</a></p>
+    <p>On your phone, tap the button. On a computer, scan the code with the F-Droid app.</p>
+  </div>
+</div>
+
+<h2>Add it by hand</h2>
+<ol>
+  <li>In F-Droid open <b>Settings → Repositories</b> and tap <b>+</b>. In Droid-ify or Neo Store, open the repositories screen and add a new one.</li>
+  <li>Address: <code>https://veigapunk.github.io/fdroid/repo</code></li>
+  <li>Fingerprint: <code>6BF33C95EE5656CF6840C68AEC65E0B4C923D622B5D2B6F83B9454FA4375BE2D</code></li>
+</ol>
+<p>The fingerprint lets the app check that the list really comes from this repository.</p>
+
+<h2>Apps</h2>
+<p>Each APK is the developer-signed file from the app's GitHub release, so you can switch between GitHub, Google Play and this repository without reinstalling.</p>
+
+<div class="app">
+  <h3>Search</h3>
+  <p>Unofficial client for Exa, Parallel and Brave Search answers. MIT. <a href="https://github.com/VeigaPunk/search-apk">Source</a></p>
+  <p class="af"><b>Non-free network services:</b> answers come from Exa, Parallel and Brave Search; you need your own account or API key for at least one.<br>
+  <b>Non-free dependency:</b> uses Google's ML Kit language identification library to answer in the language of your question.</p>
+</div>
+
+<div class="app">
+  <h3>Minerva</h3>
+  <p>Search books and papers, then download them. GPL-3.0-or-later. <a href="https://github.com/VeigaPunk/minerva-app">Source</a></p>
+  <p class="af"><b>Non-free network services:</b> searches and downloads go through third-party services, including LibGen and Sci-Hub, which are legally contested and blocked in some countries.</p>
+</div>
+
+<div class="app">
+  <h3>Bluff Harbour: Liar's Dice</h3>
+  <p>Liar's dice at a harbour tavern, solo or with friends by room code. <a href="https://github.com/VeigaPunk/bluff-harbour-online">Source (public, no licence yet)</a></p>
+  <p class="af"><b>Non-free network services:</b> online lobbies connect through the public PeerJS server; solo play works offline.<br>
+  <b>Non-free assets:</b> the code is public but has no open-source licence yet, so all rights are reserved; the music and sound effects have no licence either.</p>
+</div>
+
+<footer>
+  <p>Repository index: <a href="repo/index-v2.json">index-v2.json</a> · <a href="repo/index-v1.jar">index-v1.jar</a> · Built with <a href="https://f-droid.org/docs/Setup_an_F-Droid_App_Repo/">fdroidserver</a>.</p>
+</footer>
+</main>
+</body>
+</html>
